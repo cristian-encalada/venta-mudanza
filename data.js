@@ -20,7 +20,7 @@ const CONFIG = { whatsapp: "59894345476", currency: "UYU", lastUpdated: "2026-11
 
 const LISTINGS = [
   {
-    id: "tv", section: "items", status: "booked", price: 4500,
+    id: "tv", section: "items", status: "sold", price: 4500,
     title: { en: "Smart TV Hometech 43\"", es: "Smart TV Hometech 43\"" },
     desc: { en: "Hometech 43\" Full HD (1920×1080) smart TV, frameless. Android 12 with YouTube and Netflix, Wi-Fi, 3 HDMI, 2 USB, Ethernet. 60 Hz, 178° viewing angle.",
             es: "Smart TV Hometech 43\" Full HD (1920×1080), sin marco. Android 12 con YouTube y Netflix, Wi-Fi, 3 HDMI, 2 USB, Ethernet. 60 Hz, ángulo de visión 178°." },
@@ -36,7 +36,7 @@ const LISTINGS = [
     images: ["images/real-monitor-1.jpg", "images/real-monitor-2.jpg", "images/ml-monitor-1.jpg", "images/ml-monitor-2.jpg", "images/ml-monitor-3.jpg", "images/ml-monitor-4.jpg", "images/ml-monitor-5.jpg"]
   },
   {
-    id: "printer", section: "items", status: "sold", price: 4000,
+    id: "printer", section: "items", status: "sold", price: 2000,
     title: { en: "Printer Canon Pixma G2110", es: "Impresora Canon Pixma G2110" },
     desc: { en: "Canon Pixma G2110 colour multifunction: print, scan, copy. Refillable 4-tank ink system, up to 4800×1200 dpi colour. USB (no Wi-Fi), 100-sheet tray, A4/Letter/envelopes. 220 V.",
             es: "Impresora multifunción a color Canon Pixma G2110: imprime, escanea, copia. Sistema de 4 tanques de tinta recargables, hasta 4800×1200 dpi a color. USB (sin Wi-Fi), bandeja de 100 hojas, A4/Carta/sobres. 220 V." },
@@ -100,7 +100,7 @@ const LISTINGS = [
     images: ["images/real-airfryer-1.jpg", "images/real-airfryer-2.jpg", "images/real-airfryer-3.jpg", "images/ml-airfryer-1.jpg", "images/ml-airfryer-2.jpg", "images/ml-airfryer-3.jpg"]
   },
   {
-    id: "apartment", section: "services", status: "booked", price: 17400, priceSuffix: "month",
+    id: "apartment", section: "services", status: "sold", price: 17400, priceSuffix: "month",
     wide: true,
     extra: { en: "+ approx. 4.000 UYU common expenses (gastos comunes)", es: "+ aprox. 4.000 UYU de gastos comunes" },
     total: { en: "≈ 21.400 UYU / month in total", es: "≈ 21.400 UYU / mes en total" },
