@@ -44,7 +44,7 @@ const LISTINGS = [
     images: ["images/real-printer-1.jpg", "images/ml-printer-1.jpg", "images/ml-printer-2.jpg", "images/ml-printer-3.jpg", "images/ml-printer-4.jpg", "images/ml-printer-5.jpg", "images/ml-printer-6.jpg"]
   },
   {
-    id: "minibar", section: "items", status: "sold", price: 4500,
+    id: "minibar", section: "items", status: "available", price: 4000,
     title: { en: "Minibar Enxuta 85 L", es: "Heladera minibar Enxuta 85 L" },
     desc: { en: "Enxuta RENX110FH-A minibar fridge, white, 85 L. Small freezer compartment, vegetable drawer, 2 glass shelves, interior light, 6 temperature levels. Energy class A, 220 V. 45 × 46 cm, 85 cm high.",
             es: "Heladera minibar Enxuta RENX110FH-A, blanca, 85 L. Compartimiento congelador, cajón de verduras, 2 estantes de vidrio, luz interior, 6 niveles de temperatura. Eficiencia energética A, 220 V. 45 × 46 cm, 85 cm de alto." },
